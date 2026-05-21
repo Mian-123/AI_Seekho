@@ -1,0 +1,291 @@
+[
+  {
+    "provider_id": "PRV-1001",
+    "name": "Ali AC Services",
+    "phone": "+923001111111",
+    "category": "ac_tech",
+    "rating": 4.8,
+    "reviews_count": 142,
+    "base_price_pkr": 2500,
+    "price_min": "2,500",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6844, "_longitude": 73.0479 },
+      "address": "G-10 Markaz, Islamabad"
+    },
+    "response_rate": 98,
+    "joined_at": "2025-01-10T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1002",
+    "name": "Ahmed Plumbers",
+    "phone": "+923332222222",
+    "category": "plumber",
+    "rating": 4.2,
+    "reviews_count": 56,
+    "base_price_pkr": 1000,
+    "price_min": "1,000",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.7196, "_longitude": 73.0551 },
+      "address": "F-7, Islamabad"
+    },
+    "response_rate": 85,
+    "joined_at": "2025-03-22T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1003",
+    "name": "Fatima Salon at Home",
+    "phone": "+923453333333",
+    "category": "beautician",
+    "rating": 5.0,
+    "reviews_count": 210,
+    "base_price_pkr": 3000,
+    "price_min": "3,000",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.5415, "_longitude": 73.0921 },
+      "address": "Bahria Town, Rawalpindi"
+    },
+    "response_rate": 100,
+    "joined_at": "2024-11-05T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1004",
+    "name": "Kamran Electrician",
+    "phone": "+923004444444",
+    "category": "electrician",
+    "rating": 4.5,
+    "reviews_count": 89,
+    "base_price_pkr": 1500,
+    "price_min": "1,500",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6844, "_longitude": 73.0479 },
+      "address": "G-11 Markaz, Islamabad"
+    },
+    "response_rate": 92,
+    "joined_at": "2024-05-12T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1005",
+    "name": "Usman Carpentry",
+    "phone": "+923005555555",
+    "category": "carpenter",
+    "rating": 4.7,
+    "reviews_count": 120,
+    "base_price_pkr": 2000,
+    "price_min": "2,000",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6844, "_longitude": 73.0479 },
+      "address": "F-8, Islamabad"
+    },
+    "response_rate": 95,
+    "joined_at": "2023-11-20T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1006",
+    "name": "Hassan Painters",
+    "phone": "+923006666666",
+    "category": "painter",
+    "rating": 4.9,
+    "reviews_count": 310,
+    "base_price_pkr": 4000,
+    "price_min": "4,000",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6844, "_longitude": 73.0479 },
+      "address": "G-13, Islamabad"
+    },
+    "response_rate": 99,
+    "joined_at": "2022-08-15T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1007",
+    "name": "Tariq Auto Works",
+    "phone": "+923007777777",
+    "category": "car_mechanic",
+    "rating": 4.6,
+    "reviews_count": 78,
+    "base_price_pkr": 2000,
+    "price_min": "2,000",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6906, "_longitude": 73.0551 },
+      "address": "G-9 Markaz, Islamabad"
+    },
+    "response_rate": 88,
+    "joined_at": "2024-02-14T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1008",
+    "name": "Bilal Bike Garage",
+    "phone": "+923008888888",
+    "category": "bike_mechanic",
+    "rating": 4.3,
+    "reviews_count": 45,
+    "base_price_pkr": 800,
+    "price_min": "800",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.7060, "_longitude": 73.0422 },
+      "address": "G-6, Islamabad"
+    },
+    "response_rate": 90,
+    "joined_at": "2024-07-01T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1009",
+    "name": "Dr. Sana Home Visits",
+    "phone": "+923009999999",
+    "category": "doctor",
+    "rating": 4.9,
+    "reviews_count": 503,
+    "base_price_pkr": 1500,
+    "price_min": "1,500",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.7222, "_longitude": 73.0422 },
+      "address": "F-10, Islamabad"
+    },
+    "response_rate": 97,
+    "joined_at": "2022-03-15T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1010",
+    "name": "Noor Home Tutors",
+    "phone": "+923010101010",
+    "category": "home_tutor",
+    "rating": 4.6,
+    "reviews_count": 92,
+    "base_price_pkr": 1200,
+    "price_min": "1,200",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6906, "_longitude": 73.0630 },
+      "address": "G-10/2, Islamabad"
+    },
+    "response_rate": 91,
+    "joined_at": "2023-09-01T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1011",
+    "name": "Sultan Barber Shop",
+    "phone": "+923011111111",
+    "category": "barber",
+    "rating": 4.4,
+    "reviews_count": 67,
+    "base_price_pkr": 500,
+    "price_min": "500",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6750, "_longitude": 73.0422 },
+      "address": "G-15, Islamabad"
+    },
+    "response_rate": 80,
+    "joined_at": "2024-01-20T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1012",
+    "name": "Fresh Laundry Service",
+    "phone": "+923012121212",
+    "category": "laundry",
+    "rating": 4.7,
+    "reviews_count": 188,
+    "base_price_pkr": 1500,
+    "price_min": "1,500",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.7100, "_longitude": 73.0551 },
+      "address": "F-11, Islamabad"
+    },
+    "response_rate": 96,
+    "joined_at": "2023-04-10T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1013",
+    "name": "CleanHome Professionals",
+    "phone": "+923013131313",
+    "category": "house_cleaner",
+    "rating": 4.5,
+    "reviews_count": 134,
+    "base_price_pkr": 2500,
+    "price_min": "2,500",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6844, "_longitude": 73.0630 },
+      "address": "G-11/3, Islamabad"
+    },
+    "response_rate": 93,
+    "joined_at": "2023-06-15T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1014",
+    "name": "CoolTech Appliances",
+    "phone": "+923014141414",
+    "category": "refrigerator",
+    "rating": 4.3,
+    "reviews_count": 57,
+    "base_price_pkr": 1800,
+    "price_min": "1,800",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6750, "_longitude": 73.0630 },
+      "address": "G-14, Islamabad"
+    },
+    "response_rate": 87,
+    "joined_at": "2024-03-22T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1015",
+    "name": "WashPro Services",
+    "phone": "+923015151515",
+    "category": "washing_machine",
+    "rating": 4.4,
+    "reviews_count": 72,
+    "base_price_pkr": 1600,
+    "price_min": "1,600",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.7000, "_longitude": 73.0551 },
+      "address": "F-10/2, Islamabad"
+    },
+    "response_rate": 89,
+    "joined_at": "2024-05-01T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1016",
+    "name": "PestGuard Pakistan",
+    "phone": "+923016161616",
+    "category": "pest_control",
+    "rating": 4.8,
+    "reviews_count": 241,
+    "base_price_pkr": 3500,
+    "price_min": "3,500",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6844, "_longitude": 73.0479 },
+      "address": "G-10/4, Islamabad"
+    },
+    "response_rate": 98,
+    "joined_at": "2022-11-10T00:00:00Z"
+  },
+  {
+    "provider_id": "PRV-1017",
+    "name": "Faisal Cool Air",
+    "phone": "+923017171717",
+    "category": "ac_tech",
+    "rating": 4.3,
+    "reviews_count": 89,
+    "base_price_pkr": 2200,
+    "price_min": "2,200",
+    "is_available": true,
+    "location": {
+      "geopoint": { "_latitude": 33.6750, "_longitude": 73.0551 },
+      "address": "G-11, Islamabad"
+    },
+    "response_rate": 82,
+    "joined_at": "2024-08-01T00:00:00Z"
+  }
+]
